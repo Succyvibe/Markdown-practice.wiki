@@ -1,3 +1,11 @@
 # Title of the article
 ## Sub-title
 Here is my documentation
+How to create a table in markdown:
+|col1|col2|col3|
+---|---|---
+|col1 text|col2 text|col3|
+
+How to add an image on markdown
+
+
